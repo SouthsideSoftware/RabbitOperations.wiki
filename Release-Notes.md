@@ -1,4 +1,9 @@
-## 0.2.0 (Current master branch)
+## 0.3.0 (Current master branch -- released April 5, 2015)
+* Search capability added to web
+* Web collects and displays stats on message traffic to error and audit queues
+* Web has a link to the RavenDB management studio
+
+## 0.2.0
 * Can poll multiple RabbitMQ virtual hosts or servers
 * Embed RavenDB by default.  Defaults to port 8080.
 * Embed web for admin and searching. The web page is there but does nothing right now. Defaults to port 8082.
