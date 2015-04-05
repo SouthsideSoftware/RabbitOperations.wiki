@@ -1,4 +1,5 @@
-## 0.3.0 (Current master branch -- released April 5, 2015)
+## 0.3.0
+__Current master branch (released April 5, 2015)__
 * Search capability added to web
 * Web collects and displays stats on message traffic to error and audit queues
 * Web has a link to the RavenDB management studio
