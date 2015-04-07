@@ -1,5 +1,8 @@
-## 0.3.0
-_Current master branch (released April 5, 2015)_
+## 0.4.0 (April 7, 2015)
+* Rework display of queue metrics to handle long queue names and more queues elegantly
+* BUG FIX: Statistics for queues with long names not being displayed
+
+## 0.3.0 (April 5, 2015)
 * Search capability added to web
 * Web collects and displays stats on message traffic to error and audit queues
 * Web has a link to the RavenDB management studio
