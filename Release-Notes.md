@@ -1,3 +1,8 @@
+## 0.5.0 (April 9, 2015)
+* Index header values
+* Quick search by clicking on queue bobbles in dashboard
+* What's new popup
+
 ## 0.4.0 (April 7, 2015)
 * Rework display of queue metrics to handle long queue names and more queues elegantly
 * BUG FIX: Statistics for queues with long names not being displayed
