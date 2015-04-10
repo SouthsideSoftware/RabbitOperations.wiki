@@ -1,3 +1,8 @@
+## 0.6.0 (April 10, 2015)
+* Link to Rabbit management console for each environment
+* Better links for quick search.  Click on the environment name for a quick search on the environment.  Click on the queue name or the colored circle to do a search on the queue.
+* Upgrade to latest RavenDB 3.0 stable (build 3660)
+
 ## 0.5.0 (April 9, 2015)
 * Index header values
 * Quick search by clicking on queue bobbles in dashboard
