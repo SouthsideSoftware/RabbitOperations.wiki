@@ -3,6 +3,7 @@ __If upgrading from 0.6.0 or earlier, requires a manual upgrade of the configura
 * Rename Environment concept to Application. 
 
 __Do the following before upgrading:__
+
 1. Open RavenDB console
 2. Open the configuration document and edit
 3. Change the "Environments" array name to "Applications"
