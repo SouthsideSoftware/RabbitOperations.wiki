@@ -1,3 +1,17 @@
+## 0.7.0 (in development branch)
+__If upgrading from 0.6.0 or earlier, requires a manual upgrade of the configuration document before installing or starting the new version.  See below the list of items in the release for more detail__
+* Rename Environment concept to Application. 
+
+__Do the following before upgrading:__
+1. Open RavenDB console
+2. Open the configuration document and edit
+3. Change the "Environments" array name to "Applications"
+4. Change the name of all EnvironmentId properties in the collection to ApplicationId
+5. Change the name of all EnvironmentName properties in the collection to ApplicationName
+6. Shutdown the collector, install the new version and restart
+
+_In the future, the system will be able to upgrade configuration documents automatically_
+
 ## 0.6.0 (April 10, 2015)
 * Link to Rabbit management console for each environment
 * Better links for quick search.  Click on the environment name for a quick search on the environment.  Click on the queue name or the colored circle to do a search on the queue.
