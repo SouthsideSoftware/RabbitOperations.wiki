@@ -1,5 +1,6 @@
 ## 0.7.0 (in development branch)
-__If upgrading from 0.6.0 or earlier__, requires a manual upgrade of the configuration document before installing or starting the new version.  See below the list of items in the release for more detail.
+__If upgrading from 0.6.0 or earlier__, this version requires a manual upgrade of the configuration document before installing or starting the new version.  Please follow the manual upgrade steps shown at the end of the release notes for this version.
+
 * Rename Environment concept to Application. 
 
 __Do the following before upgrading:__
