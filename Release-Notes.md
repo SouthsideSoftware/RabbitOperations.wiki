@@ -1,9 +1,8 @@
 ## 0.7.0 (in development branch)
-__If upgrading from 0.6.0 or earlier__, this version requires a manual upgrade of the configuration document before installing or starting the new version.  Please follow the manual upgrade steps shown at the end of the release notes for this version.
 
 * Rename Environment concept to Application. 
 
-__Do the following before upgrading:__
+__If upgrading from 0.6.0 or earlier__, this version requires a manual upgrade of the configuration document before installing or starting the new version. Do the following before upgrading:
 
 1. Open RavenDB console
 2. Open the configuration document and edit
