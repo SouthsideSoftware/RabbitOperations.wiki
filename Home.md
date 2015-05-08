@@ -22,5 +22,5 @@ psake
 rabbitoperations.collector.exe install
 ```
 
-* Go to http://localhost:[port where default is 8080 unless you modified the config], go to the RabbitOperations database and edit the document with ID "ConfigurationDocuments/1" with your Rabbit connection information
+* Go to http://localhost:[port where default is 8081 unless you modified the config], go to the RabbitOperations database and edit the document with ID "ConfigurationDocuments/1" with your Rabbit connection information
 * Restart the executable or service
