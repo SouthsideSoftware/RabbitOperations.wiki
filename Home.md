@@ -16,7 +16,7 @@ psake
 ```
 
 * Modify RabbitOperations.Collector.Exe.config to set ports for RavenDB and the web as needed
-* Run from the command line by starting the executable from the command line OR install as a service.  The basics are shown below.  For more information on the command line, see the [TopShelf documentation](http://topshelf.readthedocs.org/en/latest/overview/commandline.html)
+* Run from the Powershell by starting the executable from the command line OR install as a service.  The basics are shown below. You'll need to open Powershell as admin. For more information on the command line, see the [TopShelf documentation](http://topshelf.readthedocs.org/en/latest/overview/commandline.html)
 
 ```
 rabbitoperations.collector.exe install
