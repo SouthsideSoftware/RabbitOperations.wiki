@@ -1,4 +1,4 @@
-Right now, there is no installer so you have to build the code and do some manual setup.
+Right now, there is no installer so you have to build the code and do some manual setup.  You will need Visual Studio.NET 2015 or Microsoft Build Tools 2015 installed as the application uses some C# 6.0 features. You will need .NET Framework installed for the application to work.
 
 To setup:
 
