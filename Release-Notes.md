@@ -1,8 +1,21 @@
 ## 0.7.0 (in development branch)
 
-* Rename Environment concept to Application. 
+__If upgrading from 0.6.0 or earlier__, this version requires a manual upgrade of the configuration document before installing or starting the new version. Make sure to follow the instructions at the end of the release notes for this version.
 
-__If upgrading from 0.6.0 or earlier__, this version requires a manual upgrade of the configuration document before installing or starting the new version. Do the following before upgrading:
+### Features
+
+* Rename Environment concept to Application
+* Allow retry of failed messages. Also tracks retries and associates them with the original message.
+* Improve reliability of queue poller by adding retry with exponential backoff
+* More compact display of queue information
+* Indication of active audit and error queues
+* Collapsible sections in message detail viewer
+* Better indication of search in progress
+* Improve AJAX error handling
+* BUG FIX: Not able to display messages bodies that are not in JSON format
+* BUG FIX: Not able to display messages with empty message body
+
+### Upgrade Instructions
 
 1. Open RavenDB console
 2. Open the configuration document and edit
