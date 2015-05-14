@@ -1,4 +1,4 @@
-## 0.7.0 (in development branch)
+## 0.7.0 (May 14, 2015)
 
 __If upgrading from 0.6.0 or earlier__, this version requires a manual upgrade of the configuration document before installing or starting the new version. Make sure to follow the instructions at the end of the release notes for this version.
 
