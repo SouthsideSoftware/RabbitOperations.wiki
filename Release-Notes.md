@@ -12,6 +12,7 @@ __If upgrading from 0.6.0 or earlier__, this version requires a manual upgrade o
 * Collapsible sections in message detail viewer
 * Better indication of search in progress
 * Improve AJAX error handling
+* Ability to set prefetch level. Default is 10. This improves efficiency by reducing round-trips to RabbitMQ. Values up to 50 make sense for small messages.
 * BUG FIX: Not able to display messages bodies that are not in JSON format
 * BUG FIX: Not able to display messages with empty message body
 
