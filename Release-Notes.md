@@ -1,4 +1,4 @@
-## 0.8.0 (COMING SOON -- on development branch)
+## 0.8.0 (May 23, 2015)
 
 * Nicely formatted stack dump shown on details view of error message
 * Ability to view queue stats as a gauge
