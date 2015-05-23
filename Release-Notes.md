@@ -1,3 +1,11 @@
+## 0.8.0 (COMING SOON -- on development branch)
+
+* Nicely formatted stack dump shown on details view of error message
+* Ability to view queue stats as a gauge
+* Improve performance of search screen especially when bringing back large sets of large messages
+* BUG FIX: Small memory leak in poller due to RavenDB profiler stats
+* BUG FIX: Retry to overcome RavenDB transients under high loads when there are more than 40 active queue pollers
+
 ## 0.7.0 (May 14, 2015)
 
 __If upgrading from 0.6.0 or earlier__, this version requires a manual upgrade of the configuration document before installing or starting the new version. Make sure to follow the instructions at the end of the release notes for this version.
