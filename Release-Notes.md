@@ -1,4 +1,4 @@
-**0.9.0** (2015-11-28)
+##0.9.0 (2015-11-28)
 
 * [Allow different expiration time for error messages](https://trello.com/c/LtZYeWbA/119-allow-different-expiration-time-for-error-messages "Allow different expiration time for error messages")
 * [Upgrade to latest RavenDB 3.0 stable (build 30000)](https://trello.com/c/5kigb3yy/126-upgrade-to-latest-ravendb-3-0-stable-build-30000 "Upgrade to latest RavenDB 3.0 stable (build 30000)")
